@@ -12,16 +12,16 @@
 import { realpathSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { CliExitRequested, CliUsageError, parseArgs } from './args';
-import type { ParsedCliOptions } from './args';
-import { CLI_NAME, EXIT_DIFFERENCES, EXIT_FAILURE, EXIT_USAGE, OPTION_HELP } from './help';
-import { assertSafeOutputTarget, readInput, readStdin, writeOutput } from './io';
-import { formatReport } from './report';
 import { loadConfig } from '../config/load';
 import { mergeOptions } from '../config/merge';
 import { cleanHtml } from '../core/cleaner';
 import { createDefaultOptions } from '../core/types';
 import { getPresetValues } from '../presets/index';
+import { CliExitRequested, CliUsageError, parseArgs } from './args';
+import type { ParsedCliOptions } from './args';
+import { CLI_NAME, EXIT_DIFFERENCES, EXIT_FAILURE, EXIT_USAGE, OPTION_HELP } from './help';
+import { assertSafeOutputTarget, readInput, readStdin, writeOutput } from './io';
+import { formatReport } from './report';
 
 /**
  * Process interfaces the CLI writes to and reads from.

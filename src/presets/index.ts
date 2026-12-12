@@ -7,13 +7,13 @@
  * ========================================================================
  */
 
+import type { CleanerOptions } from '../core/types';
+import { createDefaultOptions } from '../core/types';
 import { AGGRESSIVE_PRESET } from './aggressive';
 import { ARTICLE_PRESET } from './article';
 import { CLEAN_PRESET } from './clean';
 import { SAFE_PRESET } from './safe';
 import { TEXT_PRESET } from './text';
-import type { CleanerOptions } from '../core/types';
-import { createDefaultOptions } from '../core/types';
 
 /** Names of the presets the CLI and library understand. */
 export type PresetName = 'safe' | 'clean' | 'article' | 'aggressive' | 'text';

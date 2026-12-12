@@ -9,10 +9,10 @@
 
 import { Command, CommanderError, InvalidArgumentError } from 'commander';
 
-import { CLI_DESCRIPTION, CLI_EPILOGUE, CLI_NAME, CLI_VERSION, OPTION_HELP } from './help';
 import type { CleanerOptions } from '../core/types';
 import type { PresetName } from '../presets/index';
 import { PRESET_NAMES, isPresetName } from '../presets/index';
+import { CLI_DESCRIPTION, CLI_EPILOGUE, CLI_NAME, CLI_VERSION, OPTION_HELP } from './help';
 
 /** Error raised for invalid usage; the CLI maps it to exit code 2. */
 export class CliUsageError extends Error {}

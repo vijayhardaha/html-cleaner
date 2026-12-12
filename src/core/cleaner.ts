@@ -7,10 +7,6 @@
  * ========================================================================
  */
 
-import { createTransformContext } from './context';
-import { runTransforms } from './pipeline';
-import type { HtmlTransform, CleanerOptions, CleanResult, TransformContext } from './types';
-import { createDefaultOptions } from './types';
 import { formatHtml } from '../formatter/format';
 import { parseHtml } from '../parser/parse';
 import { stringifyHtml } from '../parser/stringify';
@@ -27,6 +23,10 @@ import { removeSpans } from '../transforms/spans';
 import { stripAllTags } from '../transforms/strip-tags';
 import { removeStyles } from '../transforms/styles';
 import { removeTables, tablesToDivs } from '../transforms/tables';
+import { createTransformContext } from './context';
+import { runTransforms } from './pipeline';
+import type { HtmlTransform, CleanerOptions, CleanResult, TransformContext } from './types';
+import { createDefaultOptions } from './types';
 
 /**
  * Merge partial options over the defaults.

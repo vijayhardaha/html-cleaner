@@ -9,8 +9,8 @@
 
 import { readFile } from 'node:fs/promises';
 
-import { validateOptionValues } from './merge';
 import type { CleanerOptions } from '../core/types';
+import { validateOptionValues } from './merge';
 
 /**
  * Load cleaner options from a JSON file.
